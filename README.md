@@ -14,13 +14,7 @@ Example: https://raw.githubusercontent.com/geraservicesuk/mcp-assets/main/logos/
 
 ## Regenerating
 
-Logos are generated programmatically from the monorepo at `marketing/mcp-submissions/generate-logos.js` (Node + Sharp, text-on-gradient SVG → PNG). Run from the monorepo root:
-
-```bash
-NODE_PATH=./node_modules node marketing/mcp-submissions/generate-logos.js
-```
-
-Then copy `marketing/mcp-submissions/logos/*.png` into this repo's `logos/` and push.
+Logos are generated programmatically by Gera Services Ltd and copied into this repo's `logos/` directory. Contact support@gera.services for the source assets.
 
 ## Licence
 
